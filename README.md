@@ -6,6 +6,6 @@
 
 **目前还在更新中。**
 
-<img width="720" height="540" alt="279793cbafdcffb0ae82e7df271d1798" src="https://github.com/user-attachments/assets/13185c25-2238-47b2-88a3-858b0f7deb19" />
+<img width="72" height="54" alt="279793cbafdcffb0ae82e7df271d1798" src="https://github.com/user-attachments/assets/13185c25-2238-47b2-88a3-858b0f7deb19" />
 
 **仅供参考、不要直接把我的交上去！！！**
